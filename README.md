@@ -5,6 +5,6 @@ log-archive.sh needs to be run with sudo permissions
 
 Providing an initial arguement sets the directory for the log files that will be compressed 
 
-./log-archive.sh <log-directory> 
+For example, ./log-archive.sh /var/log
 
-A tar.gz file is created here: var/backup
+A tar.gz file is created here: /var/backup
